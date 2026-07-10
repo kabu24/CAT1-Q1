@@ -1,0 +1,20 @@
+.logo{
+    width: 150px;
+    height: 150px;
+    display: block;
+    }
+h1{
+    color:orange;
+    text-align:center;
+}
+.tractor{
+    width: 400px;
+    height: 250px;
+}
+ul{
+    color:brown;
+}
+.equipments{
+    width: 300px;
+    height: 250px;
+}
